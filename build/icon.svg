@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Time Tracker</title>
+  <rect x="12" y="12" width="232" height="232" rx="56" fill="#326d78" />
+  <g fill="none" stroke="#e8f8fa" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="76" />
+    <path d="M128 82v46h38" />
+  </g>
+</svg>

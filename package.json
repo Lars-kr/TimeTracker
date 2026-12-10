@@ -1,0 +1,50 @@
+{
+  "name": "timetracker",
+  "version": "0.5.4",
+  "private": true,
+  "description": "A small desktop project timer",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "format": "prettier --write \"src/**/*.{ts,tsx}\"",
+    "predev": "install-electron",
+    "dev": "npm run build:backend && electron-vite dev",
+    "typecheck": "tsc -p tsconfig.node.json && tsc -p tsconfig.web.json",
+    "build:backend": "dotnet build backend/TimeTracker.Api --configuration Debug",
+    "build": "npm run typecheck && electron-vite build && npm run build:backend",
+    "prepreview": "install-electron",
+    "preview": "electron-vite preview",
+    "bundle": "node tools/bundle.mjs",
+    "signing:check": "node tools/windows-signing.cjs check",
+    "build:desktop": "npm run typecheck && electron-vite build",
+    "publish:backend": "node tools/publish-backend.mjs",
+    "package:desktop": "electron-builder --config electron-builder.config.cjs --win --x64 --publish never",
+    "signing:verify": "node tools/windows-signing.cjs verify",
+    "package:win": "node tools/release-settings.cjs && npm run signing:check && npm run build:desktop && npm run publish:backend && npm run package:desktop && node tools/stage-desktop-release.mjs"
+  },
+  "dependencies": {
+    "@tanstack/charts": "1.1.0",
+    "@tanstack/react-query": "^5.108.1",
+    "clsx": "^2.1.1",
+    "electron-updater": "^6.8.9",
+    "i18next": "^26.4.2",
+    "lucide-react": "^1.47.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-hot-toast": "^2.6.0",
+    "react-i18next": "^17.0.15",
+    "react-router-dom": "^7.18.6",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "^44.3.0",
+    "electron-builder": "^26.15.3",
+    "electron-vite": "^5.0.0",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2",
+    "vite": "^7.3.6"
+  }
+}

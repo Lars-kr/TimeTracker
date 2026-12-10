@@ -1,0 +1,12 @@
+{
+  "quitTitle": "Quit Time Tracker?",
+  "activeSession": "A session is still tracking time.",
+  "activeSessionDetail": "Quitting will end the session and mark it as Needs review.",
+  "endAndQuit": "End session and quit",
+  "cancel": "Cancel",
+  "checkFailed": "Could not check whether a session is active.",
+  "checkFailedDetail": "Any active session will need review the next time you open the app. Quit anyway?",
+  "quitAnyway": "Quit anyway",
+  "quitFailed": "Could not quit the app. Please try again.",
+  "updateInstallFailed": "Could not start the update installer. Time Tracker will close because its backend has stopped. Open the app again and retry the update."
+}

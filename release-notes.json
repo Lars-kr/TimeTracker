@@ -1,0 +1,35 @@
+{
+  "0.5.0": [
+    "Utvidet søkefeltet i prosjektoversikten.",
+    "Tilpasset bredden på underprosjektknapper.",
+    "Forbedret plassutnyttelsen i rapportdiagrammer.",
+    "Fjernet oppstartsvinduet og pilene i rapporter."
+  ],
+  "0.5.1": ["Lagt til redigering av starttid."],
+  "0.5.2": ["Rettet databasemeny ved manglende tilkobling."],
+  "0.5.3": [
+    "Lagt til sletting av ubrukte kategorier.",
+    "Rettet åpning av tom prosjektlinje.",
+    "Oppdateringsknappen vises også uten nye oppdateringer.",
+    "Fjernet utropstegn fra oppdateringsknappen."
+  ],
+  "0.5.4": [
+    "Ny prosjektrad vises også under redigering.",
+    "Lagt til autolagring av eksisterende prosjekter.",
+    "Fjernet lagringsikon fra eksisterende prosjektrader.",
+    "Klikk på prosjektrader for å redigere.",
+    "Starttidsjustering viser forrige oppgaves sluttid.",
+    "Lagt til sletting av økter.",
+    "Innført norske datoer og 24-timers klokkeslett.",
+    "Tydelig merket tidslinje som egen øktvisning.",
+    "Rettet flimring ved bruk av synlighetsbrytere.",
+    "Tidslinjemerker følger prosjektenes rekkefølge.",
+    "Tidslinjemerker fordeles uten overlapping.",
+    "Tidslinjen bruker egne datofelt.",
+    "Øktvisninger husker egne periodevalg.",
+    "Forbedret toppfeltet i øktoversikten.",
+    "Forbedret fokus etter oppretting av oppføringer."
+  ],
+  "0.5.5": ["Fast 24-timersformat i alle tidsfelt."],
+  "0.9.0": ["Utvidet feltet for arbeidsstatus.", "Klikk på øktrader for å redigere."]
+}

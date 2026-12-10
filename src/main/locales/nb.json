@@ -1,0 +1,12 @@
+{
+  "quitTitle": "Avslutte Time Tracker?",
+  "activeSession": "En økt registrerer fortsatt tid.",
+  "activeSessionDetail": "Økten avsluttes og merkes «Må kontrolleres» hvis du avslutter programmet.",
+  "endAndQuit": "Avslutt økten og programmet",
+  "cancel": "Avbryt",
+  "checkFailed": "Kunne ikke kontrollere om en økt er aktiv.",
+  "checkFailedDetail": "En eventuell aktiv økt må kontrolleres neste gang du åpner programmet. Vil du likevel avslutte?",
+  "quitAnyway": "Avslutt likevel",
+  "quitFailed": "Kunne ikke avslutte programmet. Prøv igjen.",
+  "updateInstallFailed": "Kunne ikke starte installasjonen. Time Tracker lukkes fordi bakgrunnsprosessen er stoppet. Åpne programmet igjen og prøv oppdateringen på nytt."
+}
